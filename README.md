@@ -1,4 +1,6 @@
-# HeadsetVoiceBridge
+# HeadsetVoiceBridge — 离开电脑也能跟 AI Agent 语音对话（AFK 耳机控）
+
+> **AFK（Away From Keyboard）神器**：站起来走动、离开键盘时，直接**滑一下蓝牙耳机**就能跟你的 AI Agent 说话并发送消息——不用走回电脑前按键盘。
 
 把任意标准蓝牙耳机（索尼 WH/WF、AirPods、Bose、森海塞尔、三星、漫步者等）的**滑动/切歌/双击手势**，变成任意 Windows AI Agent（Antigravity、Claude Code、Codex、DeepSeek Harness、Cursor 等）的**无线语音唤醒 + 可选切麦 + 一键发送**工具。
 

@@ -1,4 +1,6 @@
-# HeadsetVoiceBridge
+# HeadsetVoiceBridge — AFK Voice Control for AI Agents via Bluetooth Headset
+
+> **Away From Keyboard (AFK)?** Walk around your room and **swipe your Bluetooth headset** to talk to your AI agent and send messages — no walking back to your desk to press hotkeys.
 
 Turn standard Bluetooth headset gestures (Sony WH/WF, AirPods, Bose, Sennheiser, etc.) into per-app voice-input hotkeys, optional microphone switching, and one-gesture Send on Windows — built to integrate cleanly with AI agents (Antigravity, Claude Code, Codex, DeepSeek Harness, Cursor).
 
