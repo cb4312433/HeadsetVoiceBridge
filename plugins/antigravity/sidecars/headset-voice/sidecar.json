@@ -1,0 +1,5 @@
+{
+  "command": "REPLACE_WITH_FULL_PATH\\HeadsetVoiceBridge.exe",
+  "args": [],
+  "restart_policy": "on-failure"
+}

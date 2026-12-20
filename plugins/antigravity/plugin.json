@@ -1,0 +1,11 @@
+{
+  "name": "headset-voice-bridge",
+  "displayName": "HeadsetVoiceBridge",
+  "description": "Use Bluetooth headset swipe/tap gestures to toggle voice input, optionally switch microphones, and send messages in any foreground AI agent on Windows (zero popup windows).",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Configure HeadsetVoiceBridge for my microphone and voice hotkey",
+    "Add a profile for another app with Ctrl+D voice hotkey and Enter to send",
+    "Open HeadsetVoiceBridge settings to record my headset gesture"
+  ]
+}

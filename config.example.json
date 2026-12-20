@@ -1,0 +1,43 @@
+{
+  "trigger": "prev_track",
+  "trigger_vk": 0,
+  "send_trigger": "next_track",
+  "send_trigger_vk": 0,
+  "auto_send_on_stop": false,
+  "send_settle_ms": 600,
+  "double_press_ms": 900,
+  "switch_mic": false,
+  "talk_mic": "",
+  "restore_mic": "",
+  "mic_settle_ms": 500,
+  "beep_feedback": false,
+  "smtc_takeover": true,
+  "yield_when_other_playing": true,
+  "show_tray_icon": true,
+  "profiles": [
+    {
+      "name": "Antigravity",
+      "process": "Antigravity",
+      "enabled": true,
+      "start_hotkey": "ctrl+m",
+      "stop_hotkey": "",
+      "send_key": "enter"
+    },
+    {
+      "name": "DeepSeek Harness",
+      "process": "DeepSeek Harness",
+      "enabled": false,
+      "start_hotkey": "ctrl+d",
+      "stop_hotkey": "",
+      "send_key": "enter"
+    },
+    {
+      "name": "LearnHarness",
+      "process": "LearnHarness",
+      "enabled": false,
+      "start_hotkey": "ctrl+d",
+      "stop_hotkey": "",
+      "send_key": "enter"
+    }
+  ]
+}

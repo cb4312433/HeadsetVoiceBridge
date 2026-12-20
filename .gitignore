@@ -1,0 +1,5 @@
+HeadsetVoiceBridge.exe
+*.new.exe
+config.json
+selftest.txt
+*.log
