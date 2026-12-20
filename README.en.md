@@ -4,6 +4,19 @@
 
 Turn standard Bluetooth headset gestures (Sony WH/WF, AirPods, Bose, Sennheiser, etc.) into per-app voice-input hotkeys, optional microphone switching, and one-gesture Send on Windows — built to integrate cleanly with AI agents (Antigravity, Claude Code, Codex, DeepSeek Harness, Cursor).
 
+## Multiple Modes
+
+1. **`Win+H` Universal Dictation Mode**: set `start_hotkey` to `win+h`, `stop_hotkey` to `esc`, and `send_key` to `enter`. Works in almost any Windows text box without memorizing per-app shortcuts (note: Windows Voice Typing adds a bit of startup/commit latency).
+2. **Agent Native Voice Mode**: bind each foreground app to its own native voice hotkey (e.g., `ctrl+m` for Antigravity, `ctrl+d` for DeepSeek Harness / LearnHarness). Usually snappier than `Win+H`.
+3. **Agent-Native Skill Mode**: install `skills/headset-voice-bridge/` and ask your agent in plain language to change hotkeys or microphones; `config.json` hot-reloads automatically within ~1s.
+
+## How to Open the Settings UI
+
+By design, **no window pops up on startup**. The app sits silently in the Windows system tray (on Windows 11, check the `^` overflow menu near the clock):
+- **Option 1**: double-click the `HeadsetVoiceBridge` tray icon (or right-click → **Open Settings**).
+- **Option 2**: run `.\HeadsetVoiceBridge.exe --settings`.
+- Inside Settings you'll find a **gesture recorder**, microphone dropdowns, a running-window process picker, and per-app start/stop/send hotkeys.
+
 - **Zero always-on window**: ~40 KB native Windows executable built with the built-in .NET 4 `csc.exe` (no Electron, no installer, no runtime).
 - **Agent-native**: install `skills/headset-voice-bridge/` into your agent and configure `config.json` in plain language (hot-reloads within ~1s).
 - **On-demand Settings UI**: run `--settings` or double-click the tray icon for a gesture recorder (captures both `WH_KEYBOARD_LL` and Windows SMTC), microphone dropdowns, and per-app profile editor.
